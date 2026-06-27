@@ -1,0 +1,1 @@
+Place your photos in the images folder (e.g. hero.jpg).
